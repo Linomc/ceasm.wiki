@@ -30,4 +30,4 @@ Contexto: Você tem essas opções a seguir:
 
 - O número _a_ (que no exemplo acima foi a receita do ano 1 = 14400) é chamado de __antecedente__, e _b_ (que no exemplo acima foi a receita do ano 2=20160) é chamado de __consequente__.
 
-- obs. na situação descrita acima onde queríamos comparar o ano 1 com o ano 2 e sabíamos que o número consequente do ano 2 é maior que do ano 1, então também sabíamos que houve crescimento do ano 1 para o ano 2, para obter manter a plausibilidade, o resultado precisa ser maior que 1 e só conseguimos isso assumindo o receita do ano 1 no denominador, nesse caso *a $\not=$ 0*, ficando assim $\frac{b}{a}$.
+- obs. na situação descrita acima onde queríamos comparar o ano 1 com o ano 2 e sabíamos que o número consequente do ano 2 é maior que do ano 1, então também sabíamos que houve crescimento do ano 1 para o ano 2, para obter manter a plausibilidade, o resultado precisa ser maior que 1 e só conseguimos isso assumindo o receita do ano 1 no denominador, nesse caso *a* $\not=$ *0*, ficando assim $\frac{b}{a}$.
