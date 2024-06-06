@@ -20,3 +20,14 @@ Contexto: Você tem essas opções a seguir:
 1. A bebida mais barata
 2. As relações econômicas entre bebidas
 3. faça uma tabela listando as bebidas das mais baratas para as caras, e crie uma coluna das bebidas que compraria em ordem de prioridade para você
+---
+
+## CONCEITO
+
+### Conceito de fração como razão e conceito de razão
+
+- Dados dois números **a** e **b**, com b $\not=$ 0, dizemos **razão de a para b**, ou apenas **razão entre a e b**, nessa ordem, o quociente (resultado) de $\frac{a}{b}$ que também pode ser indicado por a:b.
+
+- O número _a_ (que no exemplo acima foi a receita do ano 1 = 14400) é chamado de __antecedente__, e _b_ (que no exemplo acima foi a receita do ano 2=20160) é chamado de __consequente__.
+
+- obs. na situação descrita acima onde queríamos comparar o ano 1 com o ano 2 e sabíamos que o número consequente do ano 2 é maior que do ano 1, então também sabíamos que houve crescimento do ano 1 para o ano 2, para obter manter a plausibilidade, o resultado precisa ser maior que 1 e só conseguimos isso assumindo o receita do ano 1 no denominador, nesse caso *a $\not=$ 0*, ficando assim $\frac{b}{a}$.
