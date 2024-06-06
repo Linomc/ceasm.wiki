@@ -14,3 +14,9 @@ c. Você tá com sede e só, mas tá indo para a turma e o combinado é você le
 Contexto: Você tem essas opções a seguir:
 
 ![coca-cola](https://github.com/Linomc/ceasm/blob/main/refrigerantes_coca-cola_razao.png)
+![guarana](https://github.com/Linomc/ceasm/blob/main/refrigentes_guarana_razao.png)
+
+## Nas células abaixo, vamos observar o programa que resolve duas questões:
+1. A bebida mais barata
+2. As relações econômicas entre bebidas
+3. faça uma tabela listando as bebidas das mais baratas para as caras, e crie uma coluna das bebidas que compraria em ordem de prioridade para você
