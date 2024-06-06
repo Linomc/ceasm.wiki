@@ -31,3 +31,16 @@ Contexto: Você tem essas opções a seguir:
 - O número _a_ (que no exemplo acima foi a receita do ano 1 = 14400) é chamado de __antecedente__, e _b_ (que no exemplo acima foi a receita do ano 2=20160) é chamado de __consequente__.
 
 - obs. na situação descrita acima onde queríamos comparar o ano 1 com o ano 2 e sabíamos que o número consequente do ano 2 é maior que do ano 1, então também sabíamos que houve crescimento do ano 1 para o ano 2, para obter manter a plausibilidade, o resultado precisa ser maior que 1 e só conseguimos isso assumindo o receita do ano 1 no denominador, nesse caso *a* $\not=$ *0*, ficando assim $\frac{b}{a}$.
+
+---
+## Vamos responder a seguinte questão
+
+1. Suponhamos que num determinado ano (vamos entender como ano 1), você tenha contabilizado todos os ganhos (receitas) e esse somatorio deu:
+* ano 1: R$14.400,00
+
+Mas no ano (vamos entender como ano 2) seguinte você teve novas oportunidades e conseguiu aumentar sua receita e esse somatório deu:
+* ano 2: R$20.160,00
+
+**Como podemos comparar os ganhos nesse intervalo de dois anos?**
+
+- Obs. Podemos pensar na diferença entre os dois anos, mas isso nos dá apenas a ideia de _crescimento_ (nesse caso específico, já que o ano 2 é maior que o ano 1) ou _retração_ (encolhimento), não a relação comparativa entre eles.
